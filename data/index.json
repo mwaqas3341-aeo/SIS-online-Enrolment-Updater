@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-01T16:44:55.542544+00:00",
+  "scraped_at": "2026-12-02T17:55:20.478862+00:00",
   "source": "https://sis.pesrp.edu.pk",
   "summary": {
     "total_districts": 40,
-    "total_schools": 38140,
-    "total_students": 10536391,
-    "total_boys": 5034922,
-    "total_girls": 5500478
+    "total_schools": 35684,
+    "total_students": 10191016,
+    "total_boys": 4875540,
+    "total_girls": 5314510
   },
   "districts": [
     {
@@ -14,407 +14,407 @@
       "district": "ATTOCK",
       "slug": "attock",
       "file": "data/attock.json",
-      "total_schools": 850,
-      "total_students": 218384,
-      "total_boys": 98632,
-      "total_girls": 119741,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 811,
+      "total_students": 213542,
+      "total_boys": 96413,
+      "total_girls": 117118,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "2",
       "district": "BAHAWALNAGAR",
       "slug": "bahawalnagar",
       "file": "data/bahawalnagar.json",
-      "total_schools": 1589,
-      "total_students": 350462,
-      "total_boys": 172949,
-      "total_girls": 177483,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 1453,
+      "total_students": 332657,
+      "total_boys": 164330,
+      "total_girls": 168302,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "3",
       "district": "BAHAWALPUR",
       "slug": "bahawalpur",
       "file": "data/bahawalpur.json",
-      "total_schools": 1305,
-      "total_students": 310009,
-      "total_boys": 151834,
-      "total_girls": 158156,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 1247,
+      "total_students": 303486,
+      "total_boys": 148666,
+      "total_girls": 154801,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "4",
       "district": "BHAKKAR",
       "slug": "bhakkar",
       "file": "data/bhakkar.json",
-      "total_schools": 967,
-      "total_students": 221254,
-      "total_boys": 119185,
-      "total_girls": 102049,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 914,
+      "total_students": 214770,
+      "total_boys": 116174,
+      "total_girls": 98576,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "5",
       "district": "CHAKWAL",
       "slug": "chakwal",
       "file": "data/chakwal.json",
-      "total_schools": 533,
-      "total_students": 98670,
-      "total_boys": 45115,
-      "total_girls": 53550,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 530,
+      "total_students": 98401,
+      "total_boys": 45073,
+      "total_girls": 53323,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "6",
       "district": "CHINIOT",
       "slug": "chiniot",
       "file": "data/chiniot.json",
-      "total_schools": 550,
-      "total_students": 165728,
-      "total_boys": 84905,
-      "total_girls": 80815,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 471,
+      "total_students": 154410,
+      "total_boys": 79763,
+      "total_girls": 74639,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "7",
       "district": "D.G. KHAN",
       "slug": "d_g_khan",
       "file": "data/d_g_khan.json",
-      "total_schools": 1214,
-      "total_students": 284723,
-      "total_boys": 147250,
-      "total_girls": 137446,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 1170,
+      "total_students": 277591,
+      "total_boys": 143751,
+      "total_girls": 133814,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "8",
       "district": "FAISALABAD",
       "slug": "faisalabad",
       "file": "data/faisalabad.json",
-      "total_schools": 1933,
-      "total_students": 735506,
-      "total_boys": 333692,
-      "total_girls": 401725,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 1827,
+      "total_students": 720285,
+      "total_boys": 327425,
+      "total_girls": 392772,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "9",
       "district": "GUJRANWALA",
       "slug": "gujranwala",
       "file": "data/gujranwala.json",
-      "total_schools": 884,
-      "total_students": 293501,
-      "total_boys": 129045,
-      "total_girls": 164425,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 842,
+      "total_students": 287242,
+      "total_boys": 125809,
+      "total_girls": 161402,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "10",
       "district": "GUJRAT",
       "slug": "gujrat",
       "file": "data/gujrat.json",
-      "total_schools": 1066,
-      "total_students": 295044,
-      "total_boys": 130412,
-      "total_girls": 164604,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 1020,
+      "total_students": 289762,
+      "total_boys": 127818,
+      "total_girls": 161916,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "11",
       "district": "HAFIZABAD",
       "slug": "hafizabad",
       "file": "data/hafizabad.json",
-      "total_schools": 533,
-      "total_students": 129978,
-      "total_boys": 62197,
-      "total_girls": 67769,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 521,
+      "total_students": 128837,
+      "total_boys": 61746,
+      "total_girls": 67079,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "12",
       "district": "JHANG",
       "slug": "jhang",
       "file": "data/jhang.json",
-      "total_schools": 1256,
-      "total_students": 321203,
-      "total_boys": 165852,
-      "total_girls": 155335,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 1128,
+      "total_students": 302366,
+      "total_boys": 157466,
+      "total_girls": 144884,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "13",
       "district": "JHELUM",
       "slug": "jhelum",
       "file": "data/jhelum.json",
-      "total_schools": 556,
-      "total_students": 134049,
-      "total_boys": 60463,
-      "total_girls": 73575,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 543,
+      "total_students": 132740,
+      "total_boys": 59967,
+      "total_girls": 72762,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "14",
       "district": "KASUR",
       "slug": "kasur",
       "file": "data/kasur.json",
-      "total_schools": 1111,
-      "total_students": 334286,
-      "total_boys": 155093,
-      "total_girls": 179168,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 1023,
+      "total_students": 321882,
+      "total_boys": 150453,
+      "total_girls": 171404,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "15",
       "district": "KHANEWAL",
       "slug": "khanewal",
       "file": "data/khanewal.json",
-      "total_schools": 1033,
-      "total_students": 357611,
-      "total_boys": 176196,
-      "total_girls": 181383,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 885,
+      "total_students": 333124,
+      "total_boys": 165446,
+      "total_girls": 167650,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "16",
       "district": "KHUSHAB",
       "slug": "khushab",
       "file": "data/khushab.json",
-      "total_schools": 664,
-      "total_students": 142302,
-      "total_boys": 74467,
-      "total_girls": 67826,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 637,
+      "total_students": 139927,
+      "total_boys": 73498,
+      "total_girls": 66420,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "37",
       "district": "KOT ADU",
       "slug": "kot_adu",
       "file": "data/kot_adu.json",
-      "total_schools": 585,
-      "total_students": 122047,
-      "total_boys": 63034,
-      "total_girls": 59009,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 541,
+      "total_students": 115768,
+      "total_boys": 59959,
+      "total_girls": 55806,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "17",
       "district": "LAHORE",
       "slug": "lahore",
       "file": "data/lahore.json",
-      "total_schools": 1028,
-      "total_students": 598400,
-      "total_boys": 253509,
-      "total_girls": 344788,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 992,
+      "total_students": 593248,
+      "total_boys": 251516,
+      "total_girls": 341629,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "18",
       "district": "LAYYAH",
       "slug": "layyah",
       "file": "data/layyah.json",
-      "total_schools": 1222,
-      "total_students": 266231,
-      "total_boys": 133196,
-      "total_girls": 133012,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 1135,
+      "total_students": 255340,
+      "total_boys": 127143,
+      "total_girls": 128178,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "19",
       "district": "LODHRAN",
       "slug": "lodhran",
       "file": "data/lodhran.json",
-      "total_schools": 632,
-      "total_students": 147194,
-      "total_boys": 75479,
-      "total_girls": 71707,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 589,
+      "total_students": 141406,
+      "total_boys": 72670,
+      "total_girls": 68728,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "20",
       "district": "MANDI BAHA UD DIN",
       "slug": "mandi_baha_ud_din",
       "file": "data/mandi_baha_ud_din.json",
-      "total_schools": 661,
-      "total_students": 184388,
-      "total_boys": 83867,
-      "total_girls": 100495,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 646,
+      "total_students": 182486,
+      "total_boys": 82844,
+      "total_girls": 99616,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "21",
       "district": "MIANWALI",
       "slug": "mianwali",
       "file": "data/mianwali.json",
-      "total_schools": 990,
-      "total_students": 218643,
-      "total_boys": 117573,
-      "total_girls": 101052,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 954,
+      "total_students": 214025,
+      "total_boys": 115223,
+      "total_girls": 98784,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "22",
       "district": "MULTAN",
       "slug": "multan",
       "file": "data/multan.json",
-      "total_schools": 1098,
-      "total_students": 340610,
-      "total_boys": 165527,
-      "total_girls": 175057,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 983,
+      "total_students": 322913,
+      "total_boys": 157185,
+      "total_girls": 165704,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "38",
       "district": "MURREE",
       "slug": "murree",
       "file": "data/murree.json",
-      "total_schools": 267,
-      "total_students": 38780,
-      "total_boys": 18420,
-      "total_girls": 20358,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 265,
+      "total_students": 38650,
+      "total_boys": 18374,
+      "total_girls": 20274,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "23",
       "district": "MUZAFFARGARH",
       "slug": "muzaffargarh",
       "file": "data/muzaffargarh.json",
-      "total_schools": 870,
-      "total_students": 213720,
-      "total_boys": 113435,
-      "total_girls": 100272,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 793,
+      "total_students": 200433,
+      "total_boys": 106971,
+      "total_girls": 93447,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "24",
       "district": "NANKANA SAHIB",
       "slug": "nankana_sahib",
       "file": "data/nankana_sahib.json",
-      "total_schools": 621,
-      "total_students": 162540,
-      "total_boys": 79598,
-      "total_girls": 82933,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 582,
+      "total_students": 157620,
+      "total_boys": 77257,
+      "total_girls": 80354,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "25",
       "district": "NAROWAL",
       "slug": "narowal",
       "file": "data/narowal.json",
-      "total_schools": 956,
-      "total_students": 187598,
-      "total_boys": 85987,
-      "total_girls": 101586,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 940,
+      "total_students": 186256,
+      "total_boys": 85350,
+      "total_girls": 100881,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "26",
       "district": "OKARA",
       "slug": "okara",
       "file": "data/okara.json",
-      "total_schools": 1112,
-      "total_students": 320109,
-      "total_boys": 155535,
-      "total_girls": 164531,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 1039,
+      "total_students": 310441,
+      "total_boys": 151988,
+      "total_girls": 158410,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "27",
       "district": "PAKPATTAN",
       "slug": "pakpattan",
       "file": "data/pakpattan.json",
-      "total_schools": 692,
-      "total_students": 198698,
-      "total_boys": 101019,
-      "total_girls": 97660,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 604,
+      "total_students": 183956,
+      "total_boys": 94542,
+      "total_girls": 89395,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "28",
       "district": "RAHIMYAR KHAN",
       "slug": "rahimyar_khan",
       "file": "data/rahimyar_khan.json",
-      "total_schools": 2092,
-      "total_students": 529503,
-      "total_boys": 272114,
-      "total_girls": 257338,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 1869,
+      "total_students": 498122,
+      "total_boys": 256279,
+      "total_girls": 241795,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "29",
       "district": "RAJANPUR",
       "slug": "rajanpur",
       "file": "data/rajanpur.json",
-      "total_schools": 775,
-      "total_students": 187153,
-      "total_boys": 105395,
-      "total_girls": 81740,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 750,
+      "total_students": 183679,
+      "total_boys": 103570,
+      "total_girls": 80092,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "30",
       "district": "RAWALPINDI",
       "slug": "rawalpindi",
       "file": "data/rawalpindi.json",
-      "total_schools": 1178,
-      "total_students": 322422,
-      "total_boys": 135667,
-      "total_girls": 186730,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 1153,
+      "total_students": 320561,
+      "total_boys": 134758,
+      "total_girls": 185778,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "31",
       "district": "SAHIWAL",
       "slug": "sahiwal",
       "file": "data/sahiwal.json",
-      "total_schools": 942,
-      "total_students": 318401,
-      "total_boys": 148546,
-      "total_girls": 169830,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 843,
+      "total_students": 302109,
+      "total_boys": 140961,
+      "total_girls": 161122,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "32",
       "district": "SARGODHA",
       "slug": "sargodha",
       "file": "data/sargodha.json",
-      "total_schools": 1455,
-      "total_students": 408181,
-      "total_boys": 186376,
-      "total_girls": 221767,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 1375,
+      "total_students": 396294,
+      "total_boys": 182059,
+      "total_girls": 214199,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "33",
       "district": "SHEIKHUPURA",
       "slug": "sheikhupura",
       "file": "data/sheikhupura.json",
-      "total_schools": 910,
-      "total_students": 295146,
-      "total_boys": 134270,
-      "total_girls": 160827,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 840,
+      "total_students": 285222,
+      "total_boys": 129827,
+      "total_girls": 155348,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "34",
       "district": "SIALKOT",
       "slug": "sialkot",
       "file": "data/sialkot.json",
-      "total_schools": 1278,
-      "total_students": 350965,
-      "total_boys": 153594,
-      "total_girls": 197325,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 1222,
+      "total_students": 345047,
+      "total_boys": 150436,
+      "total_girls": 194565,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "35",
       "district": "T.T.SINGH",
       "slug": "t_t_singh",
       "file": "data/t_t_singh.json",
-      "total_schools": 1024,
-      "total_students": 299087,
-      "total_boys": 138351,
-      "total_girls": 160721,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 931,
+      "total_students": 285305,
+      "total_boys": 132635,
+      "total_girls": 152655,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "39",
@@ -422,32 +422,32 @@
       "slug": "talagang",
       "file": "data/talagang.json",
       "total_schools": 294,
-      "total_students": 57481,
-      "total_boys": 27308,
-      "total_girls": 30170,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_students": 57451,
+      "total_boys": 27280,
+      "total_girls": 30168,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "36",
       "district": "VEHARI",
       "slug": "vehari",
       "file": "data/vehari.json",
-      "total_schools": 1101,
-      "total_students": 293365,
-      "total_boys": 143111,
-      "total_girls": 150230,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 1017,
+      "total_students": 281887,
+      "total_boys": 136781,
+      "total_girls": 145084,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     },
     {
       "district_id": "40",
       "district": "WAZIRABAD",
       "slug": "wazirabad",
       "file": "data/wazirabad.json",
-      "total_schools": 313,
-      "total_students": 83019,
-      "total_boys": 36724,
-      "total_girls": 46290,
-      "scraped_at": "2026-12-01T16:44:55.542544+00:00"
+      "total_schools": 305,
+      "total_students": 81775,
+      "total_boys": 36134,
+      "total_girls": 45636,
+      "scraped_at": "2026-12-02T17:55:20.478862+00:00"
     }
   ]
 }
