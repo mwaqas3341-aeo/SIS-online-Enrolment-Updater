@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-12T12:00:34.770295+00:00",
+  "scraped_at": "2026-12-12T15:08:35.210613+00:00",
   "source": "https://sis.pesrp.edu.pk",
   "summary": {
     "total_districts": 40,
     "total_schools": 35681,
-    "total_students": 10184373,
-    "total_boys": 4871365,
-    "total_girls": 5312026
+    "total_students": 10184819,
+    "total_boys": 4871468,
+    "total_girls": 5312369
   },
   "districts": [
     {
@@ -18,7 +18,7 @@
       "total_students": 212856,
       "total_boys": 95963,
       "total_girls": 116883,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "2",
@@ -29,7 +29,7 @@
       "total_students": 332392,
       "total_boys": 164172,
       "total_girls": 168195,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "3",
@@ -40,7 +40,7 @@
       "total_students": 303155,
       "total_boys": 148398,
       "total_girls": 154737,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "4",
@@ -51,7 +51,7 @@
       "total_students": 214692,
       "total_boys": 116149,
       "total_girls": 98523,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "5",
@@ -62,7 +62,7 @@
       "total_students": 98249,
       "total_boys": 44971,
       "total_girls": 53273,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "6",
@@ -73,7 +73,7 @@
       "total_students": 154324,
       "total_boys": 79730,
       "total_girls": 74586,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "7",
@@ -84,7 +84,7 @@
       "total_students": 277553,
       "total_boys": 143738,
       "total_girls": 133789,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "8",
@@ -95,7 +95,7 @@
       "total_students": 719610,
       "total_boys": 327102,
       "total_girls": 392420,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "9",
@@ -106,7 +106,7 @@
       "total_students": 286701,
       "total_boys": 125428,
       "total_girls": 161241,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "10",
@@ -117,7 +117,7 @@
       "total_students": 289696,
       "total_boys": 127797,
       "total_girls": 161871,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "11",
@@ -128,7 +128,7 @@
       "total_students": 128786,
       "total_boys": 61706,
       "total_girls": 67068,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "12",
@@ -139,7 +139,7 @@
       "total_students": 302307,
       "total_boys": 157401,
       "total_girls": 144890,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "13",
@@ -150,7 +150,7 @@
       "total_students": 132682,
       "total_boys": 59944,
       "total_girls": 72727,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "14",
@@ -161,7 +161,7 @@
       "total_students": 321922,
       "total_boys": 150450,
       "total_girls": 171447,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "15",
@@ -172,7 +172,7 @@
       "total_students": 332751,
       "total_boys": 165172,
       "total_girls": 167551,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "16",
@@ -183,7 +183,7 @@
       "total_students": 139836,
       "total_boys": 73453,
       "total_girls": 66374,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "37",
@@ -194,7 +194,7 @@
       "total_students": 115679,
       "total_boys": 59935,
       "total_girls": 55741,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "17",
@@ -205,7 +205,7 @@
       "total_students": 592987,
       "total_boys": 251350,
       "total_girls": 341533,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "18",
@@ -216,7 +216,7 @@
       "total_students": 255287,
       "total_boys": 127148,
       "total_girls": 128120,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "19",
@@ -227,7 +227,7 @@
       "total_students": 141348,
       "total_boys": 72631,
       "total_girls": 68707,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "20",
@@ -238,7 +238,7 @@
       "total_students": 182292,
       "total_boys": 82771,
       "total_girls": 99495,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "21",
@@ -249,7 +249,7 @@
       "total_students": 213546,
       "total_boys": 114848,
       "total_girls": 98680,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "22",
@@ -260,7 +260,7 @@
       "total_students": 322938,
       "total_boys": 157238,
       "total_girls": 165675,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "38",
@@ -271,7 +271,7 @@
       "total_students": 38624,
       "total_boys": 18364,
       "total_girls": 20258,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "23",
@@ -282,7 +282,7 @@
       "total_students": 200423,
       "total_boys": 106958,
       "total_girls": 93450,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "24",
@@ -293,7 +293,7 @@
       "total_students": 157446,
       "total_boys": 77098,
       "total_girls": 80339,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "25",
@@ -304,7 +304,7 @@
       "total_students": 186112,
       "total_boys": 85243,
       "total_girls": 100844,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "26",
@@ -315,7 +315,7 @@
       "total_students": 310389,
       "total_boys": 151966,
       "total_girls": 158379,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "27",
@@ -326,7 +326,7 @@
       "total_students": 183907,
       "total_boys": 94505,
       "total_girls": 89383,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "28",
@@ -337,7 +337,7 @@
       "total_students": 498034,
       "total_boys": 256168,
       "total_girls": 241815,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "29",
@@ -348,7 +348,7 @@
       "total_students": 183087,
       "total_boys": 103177,
       "total_girls": 79893,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "30",
@@ -359,7 +359,7 @@
       "total_students": 320266,
       "total_boys": 134580,
       "total_girls": 185661,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "31",
@@ -367,10 +367,10 @@
       "slug": "sahiwal",
       "file": "data/sahiwal.json",
       "total_schools": 843,
-      "total_students": 301384,
-      "total_boys": 140671,
-      "total_girls": 160686,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "total_students": 301830,
+      "total_boys": 140774,
+      "total_girls": 161029,
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "32",
@@ -381,7 +381,7 @@
       "total_students": 395918,
       "total_boys": 181818,
       "total_girls": 214064,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "33",
@@ -392,7 +392,7 @@
       "total_students": 285288,
       "total_boys": 129789,
       "total_girls": 155449,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "34",
@@ -403,7 +403,7 @@
       "total_students": 345561,
       "total_boys": 150657,
       "total_girls": 194855,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "35",
@@ -414,7 +414,7 @@
       "total_students": 285493,
       "total_boys": 132816,
       "total_girls": 152662,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "39",
@@ -425,7 +425,7 @@
       "total_students": 57361,
       "total_boys": 27243,
       "total_girls": 30115,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "36",
@@ -436,7 +436,7 @@
       "total_students": 281785,
       "total_boys": 136731,
       "total_girls": 145032,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     },
     {
       "district_id": "40",
@@ -447,7 +447,7 @@
       "total_students": 81706,
       "total_boys": 36086,
       "total_girls": 45615,
-      "scraped_at": "2026-12-12T12:00:34.770295+00:00"
+      "scraped_at": "2026-12-12T15:08:35.210613+00:00"
     }
   ]
 }
