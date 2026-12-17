@@ -702,11 +702,18 @@
                 <select id="sd" onchange="onDistrictChange()"><option value="">Select a district…</option></select>
             </div>
             <div class="cg">
+                <div class="cl2">🏫 Wing</div>
+                <select id="sw" onchange="onWingChange()" disabled>
+                    <option value="">All Wings</option>
+                    <option value="M-EE">Male Elementary (M-EE)</option>
+                    <option value="W-EE">Female Elementary (W-EE)</option>
+                    <option value="SE">Secondary (SE)</option>
+                </select>
+            </div>
+            <div class="cg">
                 <div class="cl2">📍 Tehsil</div>
                 <select id="st" onchange="onTehsilChange()" disabled><option value="">All Tehsils</option></select>
             </div>
-
-            <!-- WING FILTER REMOVED -->
 
             <div class="cg">
                 <div class="cl2">🏘 Markaz</div>
@@ -755,7 +762,8 @@
         let INDEX = null,
             ALL = [],
             FLT = [];
-        let appliedTehsil = '',
+        let appliedWing = '',
+            appliedTehsil = '',
             appliedMarkaz = '';
         let VIEW_MODE = 'bg';
 
@@ -920,23 +928,26 @@
                 girls: r.total_school_girls || 0,
             }));
 
+            appliedWing = '';
             appliedTehsil = '';
             appliedMarkaz = '';
+            document.getElementById('sw').value = '';
             document.getElementById('st').value = '';
             document.getElementById('sm').value = '';
 
-            const tehs = [...new Set(ALL.map(r => r.tehsil || ''))].filter(Boolean).sort();
-            const tSel = document.getElementById('st');
-            tSel.innerHTML = '<option value="">All Tehsils</option>';
-            tehs.forEach(v => {
-                const o = document.createElement('option');
-                o.value = v;
-                o.textContent = v;
-                tSel.appendChild(o);
-            });
-
+            populateTehsil();
             populateMarkaz('');
             setControlsEnabled(true);
+            recompute();
+        }
+
+        function onWingChange() {
+            appliedWing = document.getElementById('sw').value;
+            populateTehsil();               // tehsil list only shows tehsils that have this wing
+            appliedTehsil = document.getElementById('st').value;
+            appliedMarkaz = '';
+            document.getElementById('sm').value = '';
+            populateMarkaz(appliedTehsil);
             recompute();
         }
 
@@ -958,11 +969,44 @@
         }
 
         /* ═══════════════════════════════════════════════════════════════════
-           POPULATE MARKAZ (simplified, no wing filter)
+           WING CLASSIFICATION
+           SIS encodes the wing in the Markaz name:
+             "<NAME> - MALE" / "<NAME> - FEMALE" / "AEO (M|W) ..." → elementary
+             "SECONDARY-WING" (and spelling variants)               → secondary
+           Returns 'M-EE' | 'W-EE' | 'SE'.
+           ═══════════════════════════════════════════════════════════════════ */
+        function getSchoolWing(r) {
+            const m = String(r.markaz || '').toUpperCase();
+            if (/SECONDARY/.test(m)) return 'SE';
+            if (/\bFEMALE\b|\(W\)|-\s*W\b/.test(m)) return 'W-EE';
+            if (/\bMALE\b|\(M\)|-\s*M\b/.test(m)) return 'M-EE';
+            // Rare markaz names with no wing marker: fall back to the school name
+            const n = String(r.school_name || '').toUpperCase();
+            return /\bGG|GIRLS|\bGGES\b|\bGGPS\b/.test(n) ? 'W-EE' : 'M-EE';
+        }
+
+        const wingMatch = r => !appliedWing || getSchoolWing(r) === appliedWing;
+
+        function populateTehsil() {
+            const tSel = document.getElementById('st');
+            const prev = tSel.value;
+            const tehs = [...new Set(ALL.filter(wingMatch).map(r => r.tehsil || ''))].filter(Boolean).sort();
+            tSel.innerHTML = '<option value="">All Tehsils</option>';
+            tehs.forEach(v => {
+                const o = document.createElement('option');
+                o.value = v;
+                o.textContent = v;
+                tSel.appendChild(o);
+            });
+            tSel.value = tehs.includes(prev) ? prev : '';
+        }
+
+        /* ═══════════════════════════════════════════════════════════════════
+           POPULATE MARKAZ
            ═══════════════════════════════════════════════════════════════════ */
         function populateMarkaz(tehsil) {
             const mSel = document.getElementById('sm');
-            let pool = tehsil ? ALL.filter(r => r.tehsil === tehsil) : ALL;
+            let pool = (tehsil ? ALL.filter(r => r.tehsil === tehsil) : ALL).filter(wingMatch);
 
             let items = [...new Set(pool.map(r => r.markaz || ''))].filter(Boolean).sort();
 
@@ -986,7 +1030,7 @@
         }
 
         function setControlsEnabled(on) {
-            ['st', 'sm', 'vm', 'btnExport'].forEach(id => {
+            ['sw', 'st', 'sm', 'vm', 'btnExport'].forEach(id => {
                 document.getElementById(id).disabled = !on;
             });
         }
@@ -1056,6 +1100,7 @@
 
         function recompute() {
             FLT = ALL.filter(r => {
+                if (!wingMatch(r)) return false;
                 if (appliedTehsil && r.tehsil !== appliedTehsil) return false;
                 if (appliedMarkaz && r.markaz !== appliedMarkaz) return false;
                 return true;
@@ -1416,7 +1461,7 @@
 
             const prefix = isTotal ? 'classtotal_' : '';
             const scope = appliedTehsil ? 'tehsil' : 'district';
-            XLSX.writeFile(wb, `sis_pesrp_detailed_${prefix}${scope}_${_slug(dist)}_${_today()}.xlsx`);
+            XLSX.writeFile(wb, `sis_pesrp_detailed_${prefix}${_wingTag()}${scope}_${_slug(dist)}_${_today()}.xlsx`);
         }
 
         /* ═══════════════════════════════════════════════════════════════════
@@ -1551,10 +1596,11 @@
 
             const prefix = isTotal ? 'classtotal_' : '';
             const scope = appliedMarkaz ? 'markaz' : (appliedTehsil ? 'tehsil' : 'district');
-            XLSX.writeFile(wb, `sis_pesrp_${prefix}${scope}_${_slug(dist)}_${_today()}.xlsx`);
+            XLSX.writeFile(wb, `sis_pesrp_${prefix}${_wingTag()}${scope}_${_slug(dist)}_${_today()}.xlsx`);
         }
 
         const _slug = s => s.replace(/[^a-z0-9]+/gi, '_').toLowerCase();
+        const _wingTag = () => appliedWing ? appliedWing.toLowerCase().replace(/-/g, '') + '_' : '';
         const _today = () => new Date().toISOString().slice(0, 10);
     </script>
 </body>
